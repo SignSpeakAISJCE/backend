@@ -39,7 +39,7 @@ except ImportError:
 
 
 BASE_DIR = Path(__file__).resolve().parent
-PROJECT_DIR = BASE_DIR.parent
+PROJECT_DIR = BASE_DIR / "final_project"
 INSTANCE_DIR = BASE_DIR / "instance"
 BACKEND_STATIC_DIR = BASE_DIR / "static"
 UI_DIST_DIR = PROJECT_DIR / "ui1" / "dist" / "ui"
